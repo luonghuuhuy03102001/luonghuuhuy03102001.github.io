@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H-PlayForge Studios</title>
+<meta name="description" content="H-PlayForge Studios, makers of Basket Bounce, a one-tap physics basketball game for Android.">
+<link rel="icon" href="basket-bounce-icon.png">
+<style>
+  :root { --bg: #13203f; --card: #1c2d55; --text: #f4f6fb; --muted: #b9c3da; --accent: #ff8a1f; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; color: var(--text);
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         background: radial-gradient(circle at 20% 0%, #24386b, var(--bg) 60%); }
+  header { padding: 40px 16px 8px; text-align: center; }
+  header h1 { margin: 0; font-size: clamp(26px, 5vw, 38px); letter-spacing: .5px; }
+  header p { margin: 8px 0 0; color: var(--muted); }
+  main { flex: 1; display: flex; justify-content: center; align-items: flex-start; padding: 24px 16px; }
+  .card { width: 100%; max-width: 560px; display: flex; gap: 20px; align-items: center; padding: 24px;
+          background: var(--card); border-radius: 20px; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); }
+  .card img { width: 112px; height: 112px; border-radius: 24px; flex-shrink: 0; }
+  .card h2 { margin: 0 0 6px; font-size: 24px; }
+  .card p { margin: 0 0 14px; color: var(--muted); line-height: 1.45; }
+  .btn { display: inline-block; padding: 10px 18px; border-radius: 999px; background: var(--accent);
+         color: #1a1205; font-weight: 700; text-decoration: none; }
+  .links { margin-top: 12px; font-size: 14px; }
+  .links a { color: var(--muted); margin-right: 14px; }
+  footer { padding: 18px 16px; text-align: center; color: var(--muted); font-size: 13px; }
+  @media (max-width: 480px) { .card { flex-direction: column; text-align: center; } .links a { margin: 0 7px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>H-PlayForge Studios</h1>
+  <p>Small casual games, made with care.</p>
+</header>
+<main>
+  <section class="card">
+    <img src="basket-bounce-icon.png" alt="Basket Bounce icon">
+    <div>
+      <h2>Basket Bounce</h2>
+      <p>One-tap physics basketball: hold, release, bounce it into the hoop! 170 levels across 17 worlds.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.basketbounce.game">View on Google Play</a>
+      <div class="links">
+        <a href="https://basketbouncepolicy.blogspot.com/2026/11/basket-bounce-privacy-policy.html">Privacy Policy</a>
+        <a href="https://basketbouncepolicy.blogspot.com/2026/11/basket-bounce-terms-of-use.html">Terms of Use</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>&copy; 2026 H-PlayForge Studios</footer>
+</body>
+</html>
